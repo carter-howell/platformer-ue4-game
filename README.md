@@ -1,6 +1,6 @@
 # Platformer UE4 Game
 
-Status: Completed Unreal Engine project
+Status: Archived
 
 I built this as an early Unreal Engine 4 platformer where the player climbs upward while lava rises from below.
 
